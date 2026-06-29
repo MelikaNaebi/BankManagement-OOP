@@ -1,0 +1,16 @@
+F:\Projects\BankOOp\Bank\Bank\bin\Debug\net8.0-windows\Bank.exe
+F:\Projects\BankOOp\Bank\Bank\bin\Debug\net8.0-windows\Bank.deps.json
+F:\Projects\BankOOp\Bank\Bank\bin\Debug\net8.0-windows\Bank.runtimeconfig.json
+F:\Projects\BankOOp\Bank\Bank\bin\Debug\net8.0-windows\Bank.dll
+F:\Projects\BankOOp\Bank\Bank\bin\Debug\net8.0-windows\Bank.pdb
+F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\Bank.Form1.resources
+F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\Bank.csproj.GenerateResource.cache
+F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\Bank.GeneratedMSBuildEditorConfig.editorconfig
+F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\Bank.AssemblyInfoInputs.cache
+F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\Bank.AssemblyInfo.cs
+F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\Bank.csproj.CoreCompileInputs.cache
+F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\Bank.dll
+F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\refint\Bank.dll
+F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\Bank.pdb
+F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\Bank.genruntimeconfig.cache
+F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\ref\Bank.dll
