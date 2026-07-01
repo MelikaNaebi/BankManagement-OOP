@@ -14,11 +14,22 @@ namespace Bank
         {
             if (string.IsNullOrEmpty(Ownertxt.Text))
                 return;
-            BankAccount bankAccount = new BankAccount(Ownertxt.Text);
-            BankAccounts.Add(bankAccount);
-            
+
+            if (Interrestratenum.Value > 0)
+            {
+                SavingsAccount savingAccount = new SavingsAccount(Ownertxt.Text, Interrestratenum.Value);
+                BankAccounts.Add(savingAccount);
+            }
+            else {
+
+                BankAccount bankAccount = new BankAccount(Ownertxt.Text);
+                BankAccounts.Add(bankAccount);
+            }
+         
+
             RefreshGrid();
             Ownertxt.Text = "";
+            Interrestratenum.Value = 0;
 
         }
         private void RefreshGrid()
@@ -29,36 +40,34 @@ namespace Bank
 
         private void DepositBtn_Click(object sender, EventArgs e)
         {
-            if (BanckAccountsGrid.SelectedRows.Count == 1 )
+            if (BanckAccountsGrid.SelectedRows.Count == 1)
             {
                 BankAccount SelectedBankAccount = BanckAccountsGrid.SelectedRows[0].DataBoundItem as BankAccount;
 
-             string message=   SelectedBankAccount.Deposit(AmountNum.Value);
+                string message = SelectedBankAccount.Deposit(AmountNum.Value);
                 RefreshGrid();
                 AmountNum.Value = 0;
                 MessageBox.Show(message);
+
             }
         }
 
         private void WithdrawBtn_Click(object sender, EventArgs e)
         {
-            if (BanckAccountsGrid.SelectedRows.Count == 1 )
+            if (BanckAccountsGrid.SelectedRows.Count == 1)
             {
                 BankAccount SelectedBankAccount = BanckAccountsGrid.SelectedRows[0].DataBoundItem as BankAccount;
 
-                    string message = SelectedBankAccount.Withdraw(AmountNum.Value);
-                    RefreshGrid();
-                    AmountNum.Value = 0;
+                string message = SelectedBankAccount.Withdraw(AmountNum.Value);
+                RefreshGrid();
+                AmountNum.Value = 0;
 
-                    MessageBox.Show(message);
-                
+                MessageBox.Show(message);
+
 
             }
         }
 
-        private void Ownertxt_TextChanged(object sender, EventArgs e)
-        {
-
-        }
+      
     }
 }

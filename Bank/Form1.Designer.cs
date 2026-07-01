@@ -36,8 +36,11 @@
             DepositBtn = new Button();
             WithdrawBtn = new Button();
             CreateAccountBtn = new Button();
+            label3 = new Label();
+            Interrestratenum = new NumericUpDown();
             ((System.ComponentModel.ISupportInitialize)AmountNum).BeginInit();
             ((System.ComponentModel.ISupportInitialize)BanckAccountsGrid).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)Interrestratenum).BeginInit();
             SuspendLayout();
             // 
             // label1
@@ -66,7 +69,7 @@
             Ownertxt.Name = "Ownertxt";
             Ownertxt.Size = new Size(171, 27);
             Ownertxt.TabIndex = 2;
-            Ownertxt.TextChanged += Ownertxt_TextChanged;
+            //Ownertxt.TextChanged += Ownertxt_TextChanged;
             // 
             // AmountNum
             // 
@@ -109,7 +112,7 @@
             // 
             // CreateAccountBtn
             // 
-            CreateAccountBtn.Location = new Point(119, 108);
+            CreateAccountBtn.Location = new Point(123, 160);
             CreateAccountBtn.Name = "CreateAccountBtn";
             CreateAccountBtn.Size = new Size(207, 56);
             CreateAccountBtn.TabIndex = 7;
@@ -117,11 +120,30 @@
             CreateAccountBtn.UseVisualStyleBackColor = true;
             CreateAccountBtn.Click += CreateAccountBtn_Click;
             // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Segoe UI", 10F);
+            label3.Location = new Point(7, 96);
+            label3.Name = "label3";
+            label3.Size = new Size(132, 23);
+            label3.TabIndex = 9;
+            label3.Text = "Interest rate (%)";
+            // 
+            // Interrestratenum
+            // 
+            Interrestratenum.Location = new Point(154, 96);
+            Interrestratenum.Name = "Interrestratenum";
+            Interrestratenum.Size = new Size(150, 27);
+            Interrestratenum.TabIndex = 10;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(798, 423);
+            Controls.Add(Interrestratenum);
+            Controls.Add(label3);
             Controls.Add(CreateAccountBtn);
             Controls.Add(WithdrawBtn);
             Controls.Add(DepositBtn);
@@ -134,6 +156,7 @@
             Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)AmountNum).EndInit();
             ((System.ComponentModel.ISupportInitialize)BanckAccountsGrid).EndInit();
+            ((System.ComponentModel.ISupportInitialize)Interrestratenum).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -148,5 +171,7 @@
         private Button DepositBtn;
         private Button WithdrawBtn;
         private Button CreateAccountBtn;
+        private Label label3;
+        private NumericUpDown Interrestratenum;
     }
 }

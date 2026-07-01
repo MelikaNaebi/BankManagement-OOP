@@ -13,7 +13,7 @@ namespace Bank
 
         public Guid AcouuntNumber { get; set; }
 
-        public decimal Balance { get; private set; }
+        public decimal Balance { get; protected set; }
 
 
         public BankAccount(string owner)
@@ -23,7 +23,7 @@ namespace Bank
             Balance = 0;
         }
 
-        public string Deposit(decimal amount) {
+        public virtual string Deposit(decimal amount) {
 
             if (amount < 0) {
 

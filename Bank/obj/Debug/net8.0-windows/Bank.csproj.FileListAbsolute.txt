@@ -14,3 +14,4 @@ F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\refint\Bank.dll
 F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\Bank.pdb
 F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\Bank.genruntimeconfig.cache
 F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\ref\Bank.dll
+F:\Projects\BankOOp\Bank\Bank\obj\Debug\net8.0-windows\Bank.sourcelink.json
